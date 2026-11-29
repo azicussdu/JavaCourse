@@ -25,6 +25,7 @@ public class Student {
         System.out.println("Hi, my name is " + name);
         System.out.println("I am  " + age + " years old");
         System.out.println("I have  " + gpa + " gpa");
+        System.out.println("-----------------------");
     }
 }
 
