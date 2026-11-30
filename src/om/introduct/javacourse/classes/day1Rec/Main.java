@@ -12,17 +12,17 @@ public class Main {
 //        st2.name = "Marya";
 //        st2.gpa = 3.7;
 
-        Product p1 = new Product();
-        p1.id = 1;
-        p1.name = "Juice";
-        p1.amount = 10;
-        p1.price = 1.1;
-
-        p1.describe();
-        // I can make a product describe itself
-
-        p1.addAmount(5);
-
-        p1.describe();
+//        Product p1 = new Product();
+//        p1.id = 1;
+//        p1.name = "Juice";
+//        p1.amount = 10;
+//        p1.price = 1.1;
+//
+//        p1.describe();
+//        // I can make a product describe itself
+//
+//        p1.addAmount(5);
+//
+//        p1.describe();
     }
 }
