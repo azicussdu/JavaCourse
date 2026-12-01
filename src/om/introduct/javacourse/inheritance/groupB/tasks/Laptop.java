@@ -1,0 +1,20 @@
+package om.introduct.javacourse.inheritance.groupB.tasks;
+
+public class Laptop extends Product {
+    String processor;
+    int ram;
+
+    public Laptop(){}
+
+    public Laptop(long id, String name, double price, String processor, int ram){
+        this.id = id;
+        this.name = name;
+        this.price = price;
+        this.processor = processor;
+        this.ram = ram;
+    }
+
+    double getDiscountedPrice(){
+        return price * 0.85;
+    }
+}
