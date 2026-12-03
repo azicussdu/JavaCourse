@@ -10,11 +10,10 @@ public class Product {
     }
 
     public Product() {
-        System.out.println("we called Product()");
+
     }
 
     public Product(long id, String name, double price) {
-        System.out.println("we called Product(id, name, price)");
         this.id = id;
         this.name = name;
         this.price = price;
