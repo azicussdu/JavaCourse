@@ -3,7 +3,7 @@ package om.introduct.javacourse.abstraction.groupB;
 public class Main {
     public static void main(String[] args) {
 
-        Shape sh = new Shape("yellow");
+//        Shape sh = new Shape("yellow");
 
         Shape arr[] = {
                 new Rectangle("grey", 4.2, 5.1),
