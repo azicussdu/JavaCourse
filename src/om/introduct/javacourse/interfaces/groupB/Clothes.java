@@ -1,6 +1,6 @@
 package om.introduct.javacourse.interfaces.groupB;
 
-public class Clothes extends Product{
+public class Clothes extends Product implements Returnable{
     String material;
 
     public Clothes(){}
@@ -8,6 +8,12 @@ public class Clothes extends Product{
         super(name, price);
         this.material = material;
     }
+
+    @Override
+    public int getReturnDays(){
+        return 14;
+    }
+
 
     @Override
     String getCategory() {

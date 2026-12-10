@@ -39,5 +39,22 @@ public class Main {
 
         s1.printInfo();
 
+        // ----------------------
+        System.out.println("-------------------");
+
+        for(Product prod : products){
+            prod.printInfo();
+            if(prod instanceof Returnable){
+                Returnable rtn = (Returnable) prod;
+                if(rtn.canReturn(20)){
+                    System.out.println("Can return");
+                } else {
+                    System.out.println("Can not return");
+                }
+
+                System.out.println("Return days: " + rtn.getReturnDays());
+            }
+        }
+
     }
 }
