@@ -1,6 +1,4 @@
-package om.introduct.javacourse.collections;
-
-import java.util.Locale;
+package om.introduct.javacourse.collections.arraylist;
 
 public class PrimitiveTypes {
     public static void main(String[] args) {

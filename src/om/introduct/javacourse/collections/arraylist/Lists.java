@@ -1,4 +1,4 @@
-package om.introduct.javacourse.collections;
+package om.introduct.javacourse.collections.arraylist;
 
 import java.util.ArrayList;
 import java.util.List;
